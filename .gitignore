@@ -1,0 +1,26 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Dependencies and build output
+node_modules/
+vendor/
+dist/
+build/
+
+# Logs and environment files
+*.log
+.env
+.env.*
+!.env.example
+
+# Archives and temporary files
+*.zip
+*.tar.gz
+*.tmp
+*.bak

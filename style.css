@@ -1,0 +1,257 @@
+/*
+Theme Name: Sports News WordPress Theme
+Theme URI: https://example.com/sports-news-wordpress-theme
+Author: Alex Morgan
+Author URI: https://example.com
+Description: A dark, magazine-style WordPress theme for sports news, match analysis and opinion sites. Includes a featured-story grid, category carousels, trending-news sidebars, an optional athlete profile template and a built-in contact page template.
+Version: 2.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: sports-news-wordpress-theme
+Tags: blog, news, two-columns, right-sidebar, custom-logo, custom-menu, featured-images, translation-ready, threaded-comments
+*/
+
+.acf-form-submit {
+	margin-left: 15px;
+}
+
+/* Rebranded logo sizing */
+.custom-navbar .navbar-brand img {
+	width: 132px;
+	height: auto;
+}
+
+.custom-navbar .custom-logo {
+	width: auto;
+	max-width: 180px;
+	max-height: 60px;
+	height: auto;
+}
+
+.footer-site-logo img {
+	width: 132px;
+	height: auto;
+}
+
+.footer-youtube-bg {
+	background: #FF0000;
+	width: 24px !important;
+	height: 24px;
+	line-height: 24px;
+	text-align: center;
+	border-radius: 50%;
+}
+
+/* Keep excerpt links readable on the dark trending-news background */
+.trending-news .common-text a {
+	color: #FFFFFF;
+}
+
+/* Sidebar widgets */
+.widget {
+	margin-bottom: 2rem;
+	color: #FFFFFF;
+}
+
+.widget-title {
+	font-family: 'Bebas Neue', 'Inter', sans-serif;
+	font-size: 24px;
+	line-height: 1.2;
+	color: #FFFFFF;
+	margin-bottom: 1rem;
+}
+
+.widget ul {
+	list-style: none;
+	padding-left: 0;
+	margin-bottom: 0;
+}
+
+.widget ul li {
+	padding: 0.4rem 0;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.widget ul li a {
+	color: #FFFFFF;
+	text-decoration: none;
+}
+
+.widget ul li a:hover,
+.widget ul li a:focus {
+	text-decoration: underline;
+}
+
+/* Comments */
+.comments-area {
+	color: #FFFFFF;
+	margin-top: 3rem;
+}
+
+.comments-area .comments-title,
+.comments-area .comment-reply-title {
+	font-size: 24px;
+	margin-bottom: 1rem;
+}
+
+.comments-area .comment-list {
+	list-style: none;
+	padding-left: 0;
+	margin-left: 0;
+}
+
+.comments-area .comment-list .children {
+	list-style: none;
+	padding-left: 1.5rem;
+}
+
+.comments-area .comment-body {
+	padding: 1rem 0;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.comments-area .comment-author a,
+.comments-area .comment-metadata a {
+	color: #FFFFFF;
+}
+
+.comments-area .comment-form p {
+	margin-bottom: 1rem;
+}
+
+.comments-area .comment-form input:not([type="submit"]):not([type="checkbox"]),
+.comments-area .comment-form textarea {
+	width: 100%;
+	padding: 0.6rem;
+	border-radius: 4px;
+	border: 1px solid #464775;
+	background: #FFFFFF;
+	color: #2D2D2D;
+}
+
+.comments-area .comment-form .submit {
+	background: #CD0046;
+	color: #FFFFFF;
+	border: 0;
+	padding: 0.7rem 1.5rem;
+	border-radius: 4px;
+	text-transform: uppercase;
+}
+
+.comments-area .comment-navigation {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 1.5rem;
+}
+
+.comments-area .navigation.comments-pagination a,
+.comments-area .comment-navigation a {
+	color: #FFFFFF;
+}
+
+/* Default WordPress search form (search.php fallback and widgets) */
+.search-form {
+	display: flex;
+	gap: 0.5rem;
+	margin-bottom: 1.5rem;
+}
+
+.search-form label {
+	flex: 1 1 auto;
+	margin-bottom: 0;
+}
+
+.search-form .search-field {
+	width: 100%;
+	padding: 0.55rem 0.75rem;
+	border-radius: 4px;
+	border: 1px solid #464775;
+	background: #FFFFFF;
+	color: #2D2D2D;
+}
+
+.search-form .search-submit {
+	background: #CD0046;
+	color: #FFFFFF;
+	border: 0;
+	padding: 0.55rem 1.1rem;
+	border-radius: 4px;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+/* Contact form status notices */
+.contact-status {
+	padding: 0.75rem 1rem;
+	border-radius: 4px;
+	margin-bottom: 1rem;
+	font-size: 0.9rem;
+	line-height: 1.4;
+}
+
+.contact-status--success {
+	background: #E6F4EA;
+	color: #1E6B34;
+}
+
+.contact-status--error {
+	background: #FDECEA;
+	color: #8A1C13;
+}
+
+/* Empty states */
+.sports-news-empty {
+	color: #FFFFFF;
+	padding: 1rem 0;
+}
+
+.sports-news-empty a {
+	color: #FFFFFF;
+	text-decoration: underline;
+}
+
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+.screen-reader-text:focus {
+	background-color: #F1F1F1;
+	border-radius: 3px;
+	box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
+	clip: auto !important;
+	clip-path: none;
+	color: #21759B;
+	display: block;
+	font-size: 0.875rem;
+	font-weight: 700;
+	height: auto;
+	left: 5px;
+	line-height: normal;
+	padding: 15px 23px 14px;
+	text-decoration: none;
+	top: 5px;
+	width: auto;
+	z-index: 100000;
+}
+
+/* Contact page honeypot field: hidden from people, visible to naive bots */
+.sports-news-hp {
+	position: absolute !important;
+	left: -9999px !important;
+	top: auto !important;
+	width: 1px !important;
+	height: 1px !important;
+	overflow: hidden !important;
+}

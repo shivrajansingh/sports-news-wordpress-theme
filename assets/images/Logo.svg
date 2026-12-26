@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="44" viewBox="0 0 132 44" role="img" aria-label="Sports News">
+  <rect x="0" y="2" width="40" height="40" rx="9" fill="#ffffff"/>
+  <text x="20" y="29" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#0E1544">SN</text>
+  <text x="52" y="21" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="1.1" fill="#ffffff">SPORTS</text>
+  <text x="52" y="38" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="1.1" fill="#ffffff">NEWS</text>
+</svg>
